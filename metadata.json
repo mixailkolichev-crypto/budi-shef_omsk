@@ -1,0 +1,6 @@
+{
+  "name": "Badi-chef",
+  "description": "Premium private restaurant and elite catering service in Omsk, Russia, offering exclusive full-hall bookings, live chef show-cooking, and customized gastronomic events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
